@@ -6,9 +6,9 @@ market: "KRX"
 scope: "market"
 category: "macro"
 impact: "high"
-summary: "네이버 경제 11/28(101) SBS Biz·연합 다음주 경제. 국가데이터처가 2일 11월 소비자물가동향을 발표 leftover. 10월 leftover CPI +2.8%(9월 +2.9%). 한은 leftover 11월도 2%대 후반. 최근 leftover 5월부터 6개월째 3% 안팎 등락은 중동 유가 창. 11월 숫자는 당일 원문 전. 수 초반 30분의 지수 부호가 아니다. 같은 날 ICAO 한국 항공안전평가 개시·한은 잠재성장률 재추정·국회 예산안 법정 처리 기한과 층을 분리한다."
-sourceUrl: "https://n.news.naver.com/mnews/article/374/0000546432"
+summary: "인포맥스 피드 12/2 08:00 leftover. 11월 소비자물가 +2.7%. 헤드라인은 개인서비스·가공식품 상승폭 확대. 10월 leftover +2.8%(9월 +2.9%). 연합 종합 원문은 이 아침 08:02 기준 미인쇄. 지수 수준·근원·전월비는 종합이 나오기 전이라 채우지 않는다. 수 초반 30분의 지수 부호가 아니다. 같은 날 ICAO 한국 항공안전평가 개시·한은 잠재성장률 재추정·국회 예산안 법정 처리 기한과 층을 분리한다."
+sourceUrl: "https://ksureapi.einfomax.co.kr/v2/datafeed/ksure/fxlist?page=1"
 tags: ["CPI", "물가", "한국", "금통위", "국가데이터처"]
 ---
 
-네이버 경제 11/28 SBS Biz가 2일 11월 CPI 창을 섹션에 잠갔다. 10월 +2.8%는 leftover이지 11월 인쇄가 아니다.
+인포맥스 08:00 헤드가 11월 +2.7%를 잠갔다. 10월 +2.8% leftover를 11월 종합으로 바꾸지 않는다. 수 초반 30분의 현물이 아니다.
