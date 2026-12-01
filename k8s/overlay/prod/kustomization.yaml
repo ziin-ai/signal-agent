@@ -6,4 +6,4 @@ patches:
   - path: patch-deployment.yaml
 images:
   - name: ghcr.io/ziin-ai/signal-agent-content
-    newTag: e5b22db56c47ded16df18e00e79262a55b9af5c0
+    newTag: c8279710154649f1256c7ea64fde86eae061964b
