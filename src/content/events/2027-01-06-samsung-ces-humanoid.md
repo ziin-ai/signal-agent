@@ -7,7 +7,7 @@ market: "KRX"
 scope: "symbol"
 category: "product"
 impact: "high"
-summary: "네이버 IT 11/24(105) 조선비즈. CES 2027 본전시에서 삼성전자 자체 개발 휴머노이드 첫 공개 계획. 양손 각 20개 모터 총 40개, 직구동. 기본형 HR·고성능형 HE. 얼굴 OLED leftover 삼성디스플레이. 핸드랩 신설 leftover, Z폴드·Z플립 힌지 leftover 관절. 스마트폰 조립 수준 작업은 목표이지 당일 데모 확정이 아니다. 2030 자율공장 leftover·구미 19조 2028 AIDC leftover는 칸을 열지 않는다. 전시는 `2027-01-06-ces-2027`. LG전자 클로이드 1/5는 `2027-01-05-lg-cloid-ces`. 출하·양산일은 미인쇄."
+summary: "네이버 IT 11/24(105) 조선비즈. CES 2027 본전시에서 삼성전자 자체 개발 휴머노이드 첫 공개 계획. 양손 각 20개 모터 총 40개, 직구동. 기본형 HR·고성능형 HE. 얼굴 OLED leftover 삼성디스플레이. 핸드랩 신설 leftover, Z폴드·Z플립 힌지 leftover 관절. 스마트폰 조립 수준 작업은 목표이지 당일 데모 확정이 아니다. 2030 자율공장 leftover·구미 19조 2028 AIDC leftover는 칸을 열지 않는다. 더 퍼스트 룩 1/4는 `2027-01-04-samsung-first-look`. 전시는 `2027-01-06-ces-2027`. LG전자 클로이드 1/5는 `2027-01-05-lg-cloid-ces`. 출하·양산일은 미인쇄."
 sourceUrl: "https://n.news.naver.com/mnews/article/366/0001206891"
 tags: ["삼성전자", "CES", "휴머노이드", "로봇", "피지컬AI"]
 ---

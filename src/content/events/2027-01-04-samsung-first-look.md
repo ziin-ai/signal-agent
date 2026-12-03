@@ -1,0 +1,15 @@
+---
+id: "samsung-first-look-2027-01-04"
+title: "삼성전자 더 퍼스트 룩 2027 프레스 콘퍼런스"
+date: 2027-01-04
+symbol: "005930"
+market: "KRX"
+scope: "symbol"
+category: "product"
+impact: "high"
+summary: "네이버 IT·경제 12/3(105/101) 조선비즈·뉴시스 leftover. 삼성전자가 CES 2027 개막 이틀 전 1/4 19:00 현지(한국시간 1/5 12:00) 라스베이거스 윈 호텔에서 더 퍼스트 룩 2027 프레스 콘퍼런스 leftover. 2회째. 연사 leftover 노태문 대표이사, 이원진 영상디스플레이사업부장, 김철기 생활가전사업부장. TV·가전·모바일 DX 비전과 AI TV 신제품 leftover. 초청장 leftover 영문 i. 생중계 leftover 뉴스룸·유튜브·삼성 TV 플러스. 전시 leftover 1/7까지 — 칸을 열지 않는다. 더팩트 leftover 1/5 낮 12시는 한국시간이지 현지 날짜가 아니다. CES 본전시는 `2027-01-06-ces-2027`. 휴머노이드 첫 공개는 `2027-01-06-samsung-ces-humanoid`. LG 클로이드 1/5는 `2027-01-05-lg-cloid-ces`. 출하·양산일은 미인쇄."
+sourceUrl: "https://n.news.naver.com/mnews/article/366/0001209099"
+tags: ["삼성전자", "CES", "퍼스트룩", "AI TV", "DX"]
+---
+
+네이버 IT 12/3 조선비즈가 1/4 19:00 현지 윈 호텔과 노태문 연사를 섹션에 잠갔다. 뉴시스가 같은 시각을 leftover로 교차. 한국시간 1/5 정오를 현지 날짜로 읽지 않는다.
