@@ -7,7 +7,7 @@ market: "KRX"
 scope: "symbol"
 category: "supply-chain"
 impact: "high"
-summary: "공식 자료상 공개매수 거래는 2026년 말경 완료가 목표다. 완료 시 유럽·미국·인도 펩타이드 GMP 네트워크가 연결되며, 이후 스퀴즈아웃·상장폐지와 통합 실행이 밸류에이션·가이던스 재평가의 핵심 촉매가 된다."
+summary: "공식 자료상 공개매수 거래는 2026년 말경 완료가 목표다. 완료 시 유럽·미국·인도 펩타이드 GMP 네트워크가 연결되며, 이후 스퀴즈아웃·상장폐지와 통합 실행이 밸류에이션·가이던스 재평가의 핵심 촉매가 된다. 같은 날 구글플레이 외부결제 허용은 `2026-12-31-google-play-external-payment`. KRX 연말 휴장은 `2026-12-31-krx-year-end-holiday`."
 sourceUrl: "https://www.polypeptide.com/wp-content/uploads/2022/09/PolyPeptide-preliminary-HY-results-and-tender-offer.pdf"
 tags: ["삼성바이오로직스", "폴리펩타이드", "M&A", "CDMO", "클로징"]
 ---
