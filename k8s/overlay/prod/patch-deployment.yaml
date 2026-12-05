@@ -8,14 +8,14 @@ spec:
   template:
     metadata:
       annotations:
-        ziin.ai/content-rev: dfb42df4a5b05c34e9131496c2e4cc2e14d40d36
+        ziin.ai/content-rev: 70d78977172493853c0508de13ccba620869ba17
     spec:
       volumes:
         - name: content
           emptyDir: {}
       initContainers:
         - name: content
-          image: ghcr.io/ziin-ai/signal-agent-content:dfb42df4a5b05c34e9131496c2e4cc2e14d40d36
+          image: ghcr.io/ziin-ai/signal-agent-content:70d78977172493853c0508de13ccba620869ba17
           imagePullPolicy: IfNotPresent
           command: ["sh", "-c", "cp -a /content/. /shared/"]
           volumeMounts:
