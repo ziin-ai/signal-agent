@@ -6,7 +6,7 @@ market: "NASDAQ"
 scope: "market"
 category: "news"
 impact: "high"
-summary: "네이버 경제 12/5(101) 연합·12/4 leftover 이데일리·머니투데이. 나스닥·NYSE 아카 leftover 6일 21:00 ET부터 야간 세션. 한국 창은 7일 11:00. 뉴스핌 12/7 06:00·뉴스투데이 06:23이 같은 11:00을 잠갔다. 월 08:00 장전·초반 30분(09:00~09:30)의 현물이 아니다. 주 leftover 일요일 21:00~금요일 20:00, 매일 20:00~21:00 1시간 중단. 정규 leftover 09:30~16:00 유지."
+summary: "나스닥·NYSE 아카 leftover 6일 21:00 ET부터 야간 세션. 한국 첫 창은 7일 11:00 leftover. 화 08:00 장전·초반 30분(09:00~09:30)의 현물이 아니다. 주 leftover 일요일 21:00~금요일 20:00, 매일 20:00~21:00 1시간 중단. 정규 leftover 09:30~16:00 유지."
 sourceUrl: "https://n.news.naver.com/mnews/article/001/0016482007"
 tags: ["나스닥", "NYSE", "야간거래", "23시간", "서학개미"]
 ---
