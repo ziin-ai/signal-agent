@@ -6,7 +6,7 @@ market: "KRX"
 scope: "market"
 category: "policy"
 impact: "mid"
-summary: "성탄절. 한국·미국 증시 모두 휴장. 연말 유동성 공백·포지션 정리 구간의 한 축."
+summary: "성탄절. 한국·미국 증시 모두 휴장. 연말 유동성 공백·포지션 정리 구간의 한 축. 전날 비대면진료 개정 의료법 시행은 `2026-12-24-korea-telemedicine`."
 sourceUrl: "https://www.krx.co.kr/"
 tags: ["휴장", "성탄절", "KRX", "NYSE"]
 ---

@@ -1,0 +1,14 @@
+---
+id: "korea-telemedicine-2026-12-24"
+title: "비대면진료 개정 의료법 시행"
+date: 2026-12-24
+market: "KRX"
+scope: "market"
+category: "policy"
+impact: "high"
+summary: "네이버 IT 12/6 leftover(105) 조선일보. 개정 의료법 leftover 법률 제21238호, 2026-12-24 시행. 시범 leftover 약 3년 뒤 정식. 정책브리핑 leftover 10/19: 일반은 해당 기관 6개월 이내 같은 증상 대면, 초진은 주소지 같은 시·도, 초진 처방 7일 원칙·이력 확인 시 1회 30일. 의료기관 leftover 반기 전체 30%, 의사 leftover 반기 월평균 500건·치과·한의 130건. 중개매체 leftover 신고, 누적 가입 10만 이상 인증. 한겨레 leftover 12/6 복지부: 시행규칙·행정처분 규칙 규개위 심사 중, 확정안 시행일 무렵. 법 시행일은 잠김, 하위법령 숫자는 당일 전. 같은 날 엑스플러스 임시주총은 `2026-12-24-xplus-egm`. 성탄절 휴장은 `2026-12-25-krx-christmas`."
+sourceUrl: "https://n.news.naver.com/mnews/article/023/0004013709"
+tags: ["비대면진료", "의료법", "복지부", "원격의료", "플랫폼"]
+---
+
+네이버 IT 12/6 조선일보가 24일 정식 시행과 초진 7일 처방을 섹션에 잠갔다. 정책브리핑이 10/19 leftover. 한겨레 leftover 규개위 — 하위법령 확정 전 숫자를 시행일로 읽지 않는다.
