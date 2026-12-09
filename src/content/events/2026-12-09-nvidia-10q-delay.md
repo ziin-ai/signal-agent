@@ -7,9 +7,9 @@ market: "NASDAQ"
 scope: "symbol"
 category: "news"
 impact: "high"
-summary: "연장 leftover 법정 5일, 9일까지 제출. 8일 정규 IR 129.86(−0.77%). 7일 leftover 130.87(−5.72%). 5거래일 연속 하락 leftover. 상원 leftover `2026-12-03-jensen-huang-senate-hearing`. 하원 정보위 비공개 10일은 `2026-12-10-jensen-house-intel-hearing`. 같은 날 FOMC 12월 결정·한은 3분기 GDP 잠정 1.1%·제2우주센터 입지 의결과 층을 분리한다. 수 12/9 초반 30분의 현물이 아니다."
-sourceUrl: "https://investor.nvidia.com/stock-info/stock-quote-and-chart/default.aspx"
+summary: "연장 leftover 법정 5일 마지막 날 제출. SEC Accession 0001045810-26-000101, 접수 2026-12-09 16:41:29 ET. 9일 정규 IR 132.82(+2.28%). 연합 +2.35%는 IR이 아님. 하원 정보위 비공개 10일은 `2026-12-10-jensen-house-intel-hearing`. 같은 날 FOMC 25bp leftover는 `2026-12-09-us-fomc`. 브로드컴 실적은 `2026-12-09-broadcom-earnings`. 목 12/10 초반 30분의 현물이 아니다."
+sourceUrl: "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html"
 tags: ["엔비디아", "10-Q", "SEC", "젠슨황", "내부통제"]
 ---
 
-8일 IR 129.86이 leftover. 뉴시스 129.93을 IR로 읽지 않는다. 9일 창을 수 초반 30분으로 읽지 않는다.
+9일 16:41 ET 접수가 목 08:00 leftover다. IR 132.82가 SSOT. 10-Q를 목 초반 30분으로 읽지 않는다.
