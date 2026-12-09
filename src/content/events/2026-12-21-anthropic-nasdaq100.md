@@ -7,7 +7,7 @@ market: "NASDAQ"
 scope: "symbol"
 category: "news"
 impact: "high"
-summary: "네이버 경제 12/4(101) 뉴시스·뉴스1. 나스닥 leftover 3일(현지) 보도자료, 앤트로픽(ANT)이 21일 장 개장 전 나스닥100 편입 leftover. Fast Entry. 연례 leftover 12월 재편과 같은 날. 전체 편입·편출 leftover 11일 종가 후 발표 — 칸을 열지 않는다. IPO leftover 11/19 공모 83달러·조달 935억 달러. 3일 leftover 종가 121.04달러(+8%), 시총 leftover 1조6,000억 달러. JP모건 leftover 패시브 매수 127억 달러(약 16조7,000억), 재편 전체 leftover 830억 달러. 유통주식 leftover 낮아 초기 비중 제한. 같은 날 창이 비면 이 칸만 둔다."
+summary: "네이버 경제 12/4(101) 뉴시스·뉴스1. 나스닥 leftover 3일(현지) 보도자료, 앤트로픽(ANT)이 21일 장 개장 전 나스닥100 편입 leftover. Fast Entry. 연례 leftover 12월 재편과 같은 날. 러셀 미국 지수 leftover 11일 장 마감 후는 `2026-12-11-anthropic-russell`. 전체 편입·편출 leftover 11일 종가 후 발표 — 칸을 열지 않는다. 5개 주 leftover 연기 요청은 편입 취소가 아니다. IPO leftover 11/19 공모 83달러·조달 935억 달러. 3일 leftover 종가 121.04달러(+8%), 시총 leftover 1조6,000억 달러. JP모건 leftover 패시브 매수 127억 달러(약 16조7,000억), 재편 전체 leftover 830억 달러. 유통주식 leftover 낮아 초기 비중 제한. 같은 날 창이 비면 이 칸만 둔다."
 sourceUrl: "https://n.news.naver.com/mnews/article/003/0014363629"
 tags: ["앤트로픽", "나스닥100", "ANT", "QQQ", "AI"]
 ---

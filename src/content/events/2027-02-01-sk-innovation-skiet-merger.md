@@ -7,7 +7,7 @@ market: "KRX"
 scope: "symbol"
 category: "other"
 impact: "high"
-summary: "네이버 경제·IT leftover 12/7(101/105) 연합·한경·지디넷. 합병기일 leftover 2/1. SK이노 존속·SKIET 소멸, 자산·부채·권리·의무 포괄 승계. 12/22 leftover 임시주총·이사회 승인 전제. 청구권 leftover 3,500억 초과 시 해제·변경 가능 — 규모는 당일 전. 정지 leftover 1/28–2/18, 신주배정 leftover 1/29, 대금 leftover 1/27 — 칸을 열지 않는다. 연합 leftover SKIET 지난해 영업손실 2,460억·상반기 1,367억. 지디넷 leftover 3분기 누적 매출 1,168억·영업손실 1,735억. 합병신주 상장은 `2027-02-19-sk-innovation-skiet-listing`. 22일 주총은 `2026-12-22-sk-innovation-skiet-egm`. 같은 날 카카오 인적분할 기일은 `2027-02-01-kakao-spinoff-effective`. SK호라이즌 분할기일은 `2027-02-01-sk-horizon-spinoff`."
+summary: "네이버 경제·IT leftover 12/7(101/105) 연합·한경·지디넷. 합병기일 leftover 2/1. SK이노 존속·SKIET 소멸, 자산·부채·권리·의무 포괄 승계. 12/22 leftover 임시주총·이사회 승인 전제. 청구권 leftover 3,500억 초과 시 해제·변경 가능 — 규모는 당일 전. 정지 leftover 1/28–2/18, 신주배정 leftover 1/29, 대금 leftover 1/27 — 칸을 열지 않는다. 연합 leftover SKIET 지난해 영업손실 2,460억·상반기 1,367억. 지디넷 leftover 3분기 누적 매출 1,168억·영업손실 1,735억. 합병신주 상장은 `2027-02-19-sk-innovation-skiet-listing`. 22일 주총은 `2026-12-22-sk-innovation-skiet-egm`. 같은 날 SK호라이즌 분할기일은 `2027-02-01-sk-horizon-spinoff`. 카카오 인적분할 기일은 3/1 `2027-03-01-kakao-spinoff-effective`로 옮겨 이 칸과 합치지 않는다."
 sourceUrl: "https://n.news.naver.com/mnews/article/001/0016484419"
 tags: ["SK이노베이션", "SKIET", "흡수합병", "분리막", "2차전지"]
 ---
