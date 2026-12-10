@@ -7,7 +7,7 @@ market: "KRX"
 scope: "symbol"
 category: "other"
 impact: "mid"
-summary: "네이버 IT leftover 12/8(105) 지디넷. 8일 leftover 정정 공시. 주주확정을 leftover 12/18에서 2027-01-12로 옮겼다. 2/12 임시주총의 권리주주 창. 이날 매수하면 T+2 때문에 의결권이 없다. 분할비율 leftover X 0.6113 / AI 0.3887. 분할기일 leftover 3/1, 재상장 leftover 3/23. 미중 관세 휴전 1/10은 `2027-01-10-us-china-tariff-truce`. 12/18 일본은행과 합치지 않는다."
+summary: "네이버 IT leftover 12/8(105) 지디넷. 8일 leftover 정정 공시. 주주확정을 leftover 12/18에서 2027-01-12로 옮겼다. 2/12 임시주총의 권리주주 창. 이날 매수하면 T+2 때문에 의결권이 없다. 분할비율 leftover X 0.6113 / AI 0.3887. 분할기일 leftover 3/1, 재상장 leftover 3/23. 미중 관세 휴전 1/10은 `2027-01-10-us-china-tariff-truce`. 이틀 뒤 한은 1월 금통위는 `2027-01-14-bok-rate-decision`. 12/18 일본은행과 합치지 않는다."
 sourceUrl: "https://n.news.naver.com/mnews/article/092/0002448716"
 tags: ["카카오", "인적분할", "주주확정", "임시주총", "카카오AI"]
 ---
