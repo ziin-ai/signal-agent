@@ -6,7 +6,7 @@ market: "KRX"
 scope: "market"
 category: "macro"
 impact: "high"
-summary: "네이버 경제 12/10(101) 디지털타임스. 한은 leftover 2026-10-29 공표 일정. 2027년 첫 통화정책방향 결정회의 leftover 1/14. 직전 leftover 11/26 3.00%→3.25%, 황건일·이수형 동결 소수. 12/9 FOMC leftover 만장일치 25bp·4.00~4.25%, 한미 금리차 상단 1.00%p. 연준 점도표 leftover 내년 말 중간값 4.625%(9월 4.125%), 두 차례 9명·세 차례 8명. 한은 11월 leftover 내년 성장 4.1%·CPI 2.4%·근원 2.6%, 6개월 점도표 중간값 3.50%. 3분기 민간소비 leftover −0.2%. 시장 leftover 1월보다 2월 인상 우세 — 2월 통방 leftover 2/25, 12/10 섹션은 2월이라고만 적어 칸을 열지 않는다. 하나증권 leftover 1월·4월 FOMC — 날짜 미인쇄, 칸을 열지 않는다. 생산세액공제 leftover 1월 중 품목·단가 — 월 창이라 칸을 열지 않는다. 카카오 주주확정 1/12는 `2027-01-12-kakao-spinoff-record`. 다음날 SK호라이즌 주총은 `2027-01-15-sk-horizon-egm`. 같은 날 창이 비면 이 칸만 둔다."
+summary: "네이버 경제 12/10(101) 디지털타임스. 한은 leftover 2026-10-29 공표 일정. 2027년 첫 통화정책방향 결정회의 leftover 1/14. 직전 leftover 11/26 3.00%→3.25%, 황건일·이수형 동결 소수. 12/9 FOMC leftover 만장일치 25bp·4.00~4.25%, 한미 금리차 상단 1.00%p. 연준 점도표 leftover 내년 말 중간값 4.625%(9월 4.125%), 두 차례 9명·세 차례 8명. 한은 11월 leftover 내년 성장 4.1%·CPI 2.4%·근원 2.6%, 6개월 점도표 중간값 3.50%. 3분기 민간소비 leftover −0.2%. 시장 leftover 1월보다 2월 인상 우세 — 2월 통방 leftover 2/25, 12/10 섹션은 2월이라고만 적어 칸을 열지 않는다. 하나증권 leftover 1월·4월 FOMC — 날짜 미인쇄, 칸을 열지 않는다. 생산세액공제 leftover 1월 중 품목·단가 — 월 창이라 칸을 열지 않는다. 카카오 주주확정 1/12는 `2027-01-12-kakao-spinoff-record`. 다음날 SK호라이즌 주총은 `2027-01-15-sk-horizon-egm`. 1/21 2026년 연간 GDP 속보는 `2027-01-21-korea-gdp-2026-annual`. 1/14 창이 비면 이 칸만 둔다."
 sourceUrl: "https://n.news.naver.com/mnews/article/029/0003063809"
 tags: ["금통위", "금리", "원화", "한국은행", "FOMC"]
 ---
