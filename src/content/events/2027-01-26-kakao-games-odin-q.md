@@ -7,7 +7,7 @@ market: "KRX"
 scope: "symbol"
 category: "product"
 impact: "mid"
-summary: "네이버 IT 11/25(105) 매일경제. 신작 MMORPG '오딘Q: 발키리스콜'을 2027/1/26 한국·대만·일본 동시 출시 leftover. 12/29부터 사전예약 leftover — 칸은 열지 않는다. 오딘: 발할라 라이징 12월 대규모 업데이트 leftover는 일자 미인쇄라 칸을 열지 않는다. 패스 오브 엑자일 2 12/12는 `2026-12-12-kakao-games-poe2`. 같은 날 엑티브온·키움제11호스팩 합병 주주총회와 층을 분리한다."
+summary: "네이버 IT 11/25(105) 매일경제. 신작 MMORPG '오딘Q: 발키리스콜'을 2027/1/26 한국·대만·일본 동시 출시 leftover. 12/29부터 사전예약 leftover — 칸은 열지 않는다. 오딘: 발할라 라이징 12월 대규모 업데이트 leftover는 일자 미인쇄라 칸을 열지 않는다. 패스 오브 엑자일 2 12/12는 `2026-12-12-kakao-games-poe2`. 같은 날 엑티브온·키움제11호스팩 합병 주주총회와 층을 분리한다. 다음날 반도체클러스터 신청 마감은 `2027-01-27-korea-semiconductor-cluster`."
 sourceUrl: "https://n.news.naver.com/mnews/article/009/0005768543"
 tags: ["카카오게임즈", "오딘Q", "발키리스콜", "MMORPG", "출시"]
 ---
