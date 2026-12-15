@@ -1,0 +1,14 @@
+---
+id: "encinal-capital-call-2026-12-22"
+title: "엔시날 대미투자 2차 캐피털콜 기한"
+date: 2026-12-22
+market: "KRX"
+scope: "market"
+category: "policy"
+impact: "high"
+summary: "네이버 경제 12/15(101) 헤럴드 `016/0002737107`. leftover 연합·한경 12/8. 미 상무 leftover 10/15(동부) 텍사스 엔시날 가스복합 76억달러 2차 캐피털콜. 기한 leftover 12/22(동부). 1차 leftover 24억달러. 합치면 leftover 100억달러·총사업비 223억달러의 45%, 설비용량 leftover 6.5GW. 용도 leftover 1·2단계 착공 공사비·3·4단계 가스터빈 등 장납기. 착공 leftover 내년, 운전 leftover 2029~2032. PPA leftover 미확정. 한미전략투자 운영위 leftover 이달 하순 송금 여부 — 월 창이라 칸을 열지 않는다. 김정관 leftover 15~17일 방미·18일 한일 산업장관 — 출장·미팅이라 칸을 열지 않는다. 같은 날 SKIET 임시주총은 `2026-12-22-sk-innovation-skiet-egm`. 17일 러트닉 증언은 `2026-12-17-lutnick-senate-testimony`. 송금 확정·집행은 당일 전."
+sourceUrl: "https://n.news.naver.com/mnews/article/016/0002737107"
+tags: ["대미투자", "엔시날", "캐피털콜", "텍사스", "한미전략투자"]
+---
+
+네이버 경제 12/15 헤럴드가 22일 76억달러 기한을 섹션에 잠갔다. 연합·한경 12/8 leftover가 캐피털콜 기한으로 교차. 운영위 하순 의결을 이 칸의 송금 완료로 읽지 않는다.
