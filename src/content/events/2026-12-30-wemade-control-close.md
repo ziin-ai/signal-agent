@@ -1,0 +1,15 @@
+---
+id: "wemade-control-close-2026-12-30"
+title: "위메이드 임시주총·최대주주 변경 잔금"
+date: 2026-12-30
+symbol: "112040"
+market: "KRX"
+scope: "symbol"
+category: "news"
+impact: "mid"
+summary: "네이버 IT 12/15(105) 연합 `001/0016500051`·지디넷 `092/0002449621`·조선비즈 `366/0001211764`. leftover 30일 08:00 임시주총. leftover 정관 이사 수 상한 폐지, 사내이사 4명·독립이사 2명. leftover 목푸이밍 등 네오펄스 측. leftover 주식양수도 종결이 효력 조건. leftover 6/30 SPA 39.33%(1,335만738주) 9,200억, 잔금 leftover 8,280억. leftover 10/30 창은 `2026-10-30-wemade-control-close` — 선행조건 지연으로 이 칸. leftover 중국 ODI 승인. leftover 종결 시 네오펄스 40.25% 최대주주. leftover 킹넷은 네오스피어 49%. 잔금·지분 이전 완료는 당일 전. 전날 배당락·연말 폐장은 `2026-12-29-year-end-book-closing`. 31일 구글플레이·KRX 휴장은 `2026-12-31-google-play-external-payment`·`2026-12-31-krx-year-end-holiday`."
+sourceUrl: "https://n.news.naver.com/mnews/article/001/0016500051"
+tags: ["위메이드", "최대주주", "네오펄스", "킹넷", "임시주총"]
+---
+
+네이버 IT 12/15 연합이 30일 임시주총과 ODI 승인 뒤 잔금을 섹션에 잠갔다. 지디넷이 08:00·8,280억 leftover로 교차. 10/30 창을 이 칸의 종결로 읽지 않는다.
