@@ -1,0 +1,14 @@
+---
+id: "korea-public-institution-relocation-2026-12-23"
+title: "제2차 공공기관 지방이전 계획 발표"
+date: 2026-12-23
+market: "KRX"
+scope: "market"
+category: "policy"
+impact: "high"
+summary: "네이버 경제 leftover 12/17(101) KBS `056/0012315128`·연합 `001/0016503717`. leftover 23일 10:00 정부서울청사. leftover 한성숙 총리·박정현 지방시대위원장·홍지선 국토 합동 브리핑. leftover 이전 대상·지역별 배치·종사자 지원·혁신도시 정주·추진계획. leftover 수도권 공공기관 350여 곳, 잔류 최소화. leftover 3대 국책은행(산은·수은·IBK)·농협중앙회·한국마사회 포함 여부. leftover 한은 본점 이전설 — 한은법 7조 서울 주사무소, 총재·노조 반대. leftover 명단 지라시는 국토부 사실무근. leftover 내년 착수·선도이전 예산 약 1,647억. 포함 기관·이전지는 당일 전. 같은 날 한은 금융안정회의는 `2026-12-23-bok-financial-stability`. 삼성 DS 전략협의회는 `2026-12-23-samsung-ds-strategy-council`. 美 11월 PCE는 `2026-12-23-us-pce-november`. 엠디에스코리아 12/23 상장은 규모 창이라 칸을 열지 않는다."
+sourceUrl: "https://n.news.naver.com/mnews/article/056/0012315128"
+tags: ["공공기관", "지방이전", "한국은행", "국책은행", "국토부"]
+---
+
+네이버 경제 leftover 12/17 KBS가 23일 발표를 섹션에 잠갔다. 연합 leftover가 350여 곳과 한은·국책은행 포함 여부를 교차. 지라시 명단을 이 칸의 배치로 읽지 않는다.

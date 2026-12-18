@@ -6,7 +6,7 @@ market: "GLOBAL"
 scope: "all"
 category: "other"
 impact: "mid"
-summary: "네이버 IT·경제 12/17(105/101) 뉴스1 `421/0009350334`·이데일리 leftover. leftover 제45회. leftover 1월 11일부터 14일(현지) 샌프란시스코. leftover 롯데바이오로직스가 중장기 성장 전략 공개. leftover 12/16 이데일리 `018/0006426331`·헤럴드: 지아이이노베이션 공식 초청. leftover 티움바이오·압타바이오도 참가 보도 — 개별 IR 칸을 열지 않는다. leftover 가이던스·수주·기술수출은 당일 전. 전날 미중 관세 휴전은 `2027-01-10-us-china-tariff-truce`. 다음날 카카오 주주확정은 `2027-01-12-kakao-spinoff-record`. 1/14 금통위는 `2027-01-14-bok-rate-decision`. 1/12·1/13 칸을 열지 않는다."
+summary: "네이버 IT·경제 12/17(105/101) 뉴스1 `421/0009350334`·이데일리 leftover. leftover 제45회. leftover 1월 11일부터 14일(현지) 샌프란시스코. leftover 롯데바이오로직스가 중장기 성장 전략 공개. leftover 12/16 이데일리 `018/0006426331`·헤럴드: 지아이이노베이션 공식 초청. leftover 티움바이오·압타바이오도 참가 보도 — 개별 IR 칸을 열지 않는다. leftover 가이던스·수주·기술수출은 당일 전. 전날 미중 관세 휴전은 `2027-01-10-us-china-tariff-truce`. 다음날 카카오 주주확정은 `2027-01-12-kakao-spinoff-record`. 1/13 현대모비스 매수청구 대금은 `2027-01-13-hyundai-mobis-appraisal-pay`. 1/14 금통위는 `2027-01-14-bok-rate-decision`. 1/12·1/13 JPM 개별 IR 칸을 열지 않는다."
 sourceUrl: "https://n.news.naver.com/mnews/article/421/0009350334"
 tags: ["JP모건", "헬스케어", "바이오", "롯데바이오로직스", "콘퍼런스"]
 ---
