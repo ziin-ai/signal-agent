@@ -6,9 +6,9 @@ market: "GLOBAL"
 scope: "all"
 category: "macro"
 impact: "high"
-summary: "BEA Personal Income and Outlays(11월) — PCE. GDP 3분기 3차 추정치와 동시. 연말·연초 금리 기대의 마지막 주요 물가 입력. 같은 날 제2차 공공기관 지방이전 계획 발표는 `2026-12-23-korea-public-institution-relocation`. 한은 금융안정회의는 `2026-12-23-bok-financial-stability`. 삼성 DS 전략협의회는 `2026-12-23-samsung-ds-strategy-council`."
-sourceUrl: "https://www.bea.gov/news/schedule/"
+summary: "12/20 08:00 leftover. 인포맥스 07:00 `20261220070002221`: 11월 PCE 전달 대비 보합, 근원 +0.2%, 3분기 GDP 확정 연율 4.3%. 연합 주간 서상영 0.08/0.25는 보합/0.2와 충돌 — 인포맥스가 컨센 SSOT. 숫자는 당일 전. 같은 날 제2차 공공기관 지방이전 계획 발표는 `2026-12-23-korea-public-institution-relocation`. 한은 금융안정회의는 `2026-12-23-bok-financial-stability`. 삼성 DS 전략협의회는 `2026-12-23-samsung-ds-strategy-council`. 22일 미·이스라엘은 `2026-12-22-us-israel-summit`. 월 초반 30분이 아니다."
+sourceUrl: "https://ksureapi.einfomax.co.kr/v2/datafeed/ksure/fxview?id=20261220070002221"
 tags: ["PCE", "Fed", "물가", "BEA"]
 ---
 
-BEA 스케줄 08:30 ET.
+일 아침 인포맥스 07:00이 PCE 보합·근원 +0.2% leftover를 잠갔다. 서상영 0.08/0.25와 평균하지 않는다. 월 초반 30분이 아니다. BEA 스케줄 08:30 ET.
