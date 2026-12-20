@@ -6,7 +6,7 @@ market: "KRX"
 scope: "market"
 category: "policy"
 impact: "high"
-summary: "네이버 경제 12/3(101) 뉴시스 leftover. 2일 본회의가 상속세 및 증여세법 개정안 leftover. 상장주식 PBR 0.8 미만이면 주가 누르기로 보고 비상장 보충적 평가(순손익가치·순자산가치 3대 2, 순자산 80% 하한) leftover. 시행 leftover 2028-01-01 이후 상속·증여분. 정부안 leftover 2027-04-01은 이 칸이 아니다. 유안타 leftover 작년 기준 PBR 0.8 미만 1,095곳(43%). 예외 leftover 최근 6반기 중 3회 이상 업종별 PBR 상위 50%·저PBR 탈피 노력·경영난 기업, 평가심의위 소명. 자회사 시가 평가 leftover 수정안에서 빠져 지주 자회사 누르기 유인 leftover — 해석이지 시행 세칙이 아니다. 가상자산 과세는 `2029-01-01-korea-crypto-income-tax`. 거래소 시총 기준 2028-01-01 500억/300억 leftover는 칸을 열지 않는다."
+summary: "네이버 경제 12/3(101) 뉴시스 leftover. 2일 본회의가 상속세 및 증여세법 개정안 leftover. 상장주식 PBR 0.8 미만이면 주가 누르기로 보고 비상장 보충적 평가(순손익가치·순자산가치 3대 2, 순자산 80% 하한) leftover. 시행 leftover 2028-01-01 이후 상속·증여분. 정부안 leftover 2027-04-01은 이 칸이 아니다. 유안타 leftover 작년 기준 PBR 0.8 미만 1,095곳(43%). 예외 leftover 최근 6반기 중 3회 이상 업종별 PBR 상위 50%·저PBR 탈피 노력·경영난 기업, 평가심의위 소명. 자회사 시가 평가 leftover 수정안에서 빠져 지주 자회사 누르기 유인 leftover — 해석이지 시행 세칙이 아니다. 네이버 경제 12/20(101) 아시아경제 `277/0005858657`: leftover 거래소 11/2 업종 내 3년 누적 PBR 코스피 하위 25%·코스닥 하위 10% 저PBR 151곳 공표 — 명단이지 2028 시행이 아니다. leftover 기존 자사주 소각 기한 2027-09-05는 `2027-09-05-korea-treasury-stock-cancellation`. 가상자산 과세는 `2029-01-01-korea-crypto-income-tax`. 거래소 시총 기준 2028-01-01 500억/300억 leftover는 칸을 열지 않는다."
 sourceUrl: "https://n.news.naver.com/mnews/article/003/0014360688"
 tags: ["주가누르기", "상속세", "증여세", "PBR", "본회의"]
 ---
