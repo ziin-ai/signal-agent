@@ -1,0 +1,15 @@
+---
+id: "kakao-hearts-cbt-2026-12-29"
+title: "카카오 AI 에이전트 하츠 비공개 베타"
+date: 2026-12-29
+symbol: "035720"
+market: "KRX"
+scope: "symbol"
+category: "product"
+impact: "mid"
+summary: "네이버 IT 12/22(105) 뉴시스 `003/0014398280`. leftover 파이낸셜뉴스 08:47. leftover 공식 hearts.kakao.com 12월 29일 CBT. leftover 사전 신청자 중 선정분 순차, leftover Kanana Tips 안내. leftover 카카오톡 두 손가락·죠르디. leftover 메시지·선물·송금은 이용자 확인, leftover 대화 분석 후 즉시 삭제. leftover 이프카카오 26 카나나 스페이스에서 하츠로 개명. leftover 전자신문 12/17 정식 출시 1분기 — 분기 창이라 칸을 열지 않는다. leftover 제논 30일 퍼스널 에이전트 베타는 규모·제품. leftover KT 1노조 29일 선거는 HR. leftover 웹젠 코미케 C109는 제품. 같은 날 배당락·연말 폐장 구간은 `2026-12-29-year-end-book-closing`. SK하이닉스 3분기 현금배당 지급은 `2026-12-29-sk-hynix-q3-dividend-pay`. leftover 12/29 ESI는 타이틀에 없어 한은 달력만으로 칸을 열지 않는다. 이프카카오 10/13은 `2026-10-13-ifkakao-26`. 분할 기준일 1/12는 `2027-01-12-kakao-spinoff-record`. 선정 규모·요금은 당일 전."
+sourceUrl: "https://n.news.naver.com/mnews/article/003/0014398280"
+tags: ["카카오", "하츠", "카나나", "AI에이전트", "카카오톡"]
+---
+
+네이버 IT 12/22 뉴시스가 29일 하츠 CBT를 섹션에 잠갔다. 공식 페이지가 같은 날을 교차. 1분기 정식 출시를 이 칸의 종결로 읽지 않는다.
