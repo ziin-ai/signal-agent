@@ -6,7 +6,7 @@ market: "KRX"
 scope: "market"
 category: "policy"
 impact: "mid"
-summary: "네이버 경제 12/17(101) 연합 `001/0016504730`·뉴스1 `421/0009350243`·비즈워치 `648/0000053596`. leftover 거래소 공지. leftover 정규장 오전 10시, 파생 정규장 leftover 오전 9시 45분. leftover 마감은 평소와 동일. leftover 개장식에 따른 1시간 순연. leftover 넥스트레이드 프리마켓 미운영, 메인마켓·대량·바스켓 leftover 10시 0분 30초. leftover 올해 마지막 거래 12/30, 31일 휴장. leftover 배당락 12/29, 28일까지 매수. leftover 30일 파생 야간거래는 정상. leftover CCP·TR 연말 휴장 없이 정상. 12/31 휴장은 `2026-12-31-krx-year-end-holiday`. 12/29 배당락은 `2026-12-29-year-end-book-closing`. 같은 날 삼성 더 퍼스트 룩은 `2027-01-04-samsung-first-look`. LG 더 프리뷰는 `2027-01-04-lg-the-preview`. 시초가 등락을 개장식 시간으로 읽지 않는다."
+summary: "네이버 경제 12/17(101) 연합 `001/0016504730`·뉴스1 `421/0009350243`·비즈워치 `648/0000053596`. leftover 거래소 공지. leftover 정규장 오전 10시, 파생 정규장 leftover 오전 9시 45분. leftover 마감은 평소와 동일. leftover 개장식에 따른 1시간 순연. leftover 넥스트레이드 프리마켓 미운영, 메인마켓·대량·바스켓 leftover 10시 0분 30초. leftover 올해 마지막 거래 12/30, 31일 휴장. leftover 배당락 12/29, 28일까지 매수. leftover 30일 파생 야간거래는 정상. leftover CCP·TR 연말 휴장 없이 정상. 12/31 휴장은 `2026-12-31-krx-year-end-holiday`. 12/29 배당락은 `2026-12-29-year-end-book-closing`. 같은 날 삼성 더 퍼스트 룩은 `2027-01-04-samsung-first-look`. LG 더 프리뷰는 `2027-01-04-lg-the-preview`. leftover 금투 광고 개선안 시행은 `2027-01-04-korea-securities-ad-rules` — 개장식과 합치지 않는다. 시초가 등락을 개장식 시간으로 읽지 않는다."
 sourceUrl: "https://www.yna.co.kr/view/AKR20261217068000008"
 tags: ["KRX", "개장식", "거래시간", "넥스트레이드", "수급"]
 ---
