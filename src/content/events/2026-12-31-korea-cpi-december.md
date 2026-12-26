@@ -1,0 +1,14 @@
+---
+id: "korea-cpi-december-2026-12"
+title: "한국 12월·연간 소비자물가 발표"
+date: 2026-12-31
+market: "KRX"
+scope: "market"
+category: "macro"
+impact: "high"
+summary: "네이버 경제 12/26(101) 연합 `001/0016520766` AKR20261226016600002 leftover 다음주 경제. leftover 국가데이터처 31일 2026년 12월 소비자물가동향과 연간 소비자물가동향. leftover 11월 CPI leftover 전년 +2.7%는 `2026-12-02-korea-cpi-november`이지 이 칸의 숫자가 아니다. leftover 2025년 연간 leftover +2.1%는 작년 창. leftover 중동전쟁 석유 제품은 배경이지 12월 기여가 아니다. leftover 목 휴장일 공표라 현물 창이 아니다. leftover 첫 현금은 1/4. leftover 아시아경제 leftover 12/25(101) `277/0005861046` leftover 키움 주간도 31일 물가를 잠갔다. leftover 「2027년부터 이렇게 달라집니다」 같은 날 공표는 책자라 칸을 열지 않는다. leftover 12/30 산업활동은 `2026-12-30-korea-industrial-activity-november`. leftover 12/29 ESI는 `2026-12-29-bok-esi-december`. 같은 날 KRX 휴장은 `2026-12-31-krx-year-end-holiday`. leftover 구글플레이 외부결제는 `2026-12-31-google-play-external-payment`. leftover 삼성바이오 폴리펩타이드 완료 목표는 `2026-12-31-samsung-biologics-polypeptide-close`. leftover 12월 FOMC 의사록은 `2026-12-31-fomc-december-minutes` — 합치지 않는다. leftover 1/4 10시 개장은 `2027-01-04-krx-new-year-open`."
+sourceUrl: "https://www.yna.co.kr/view/AKR20261226016600002"
+tags: ["CPI", "물가", "한국", "금통위", "국가데이터처"]
+---
+
+네이버 경제 12/26 연합 다음주 경제가 31일 12월·연간 물가를 섹션에 잠갔다. 11월 +2.7%를 이 칸의 인쇄로 읽지 않는다. 휴장일 숫자를 월 시가로 바꾸지 않는다.

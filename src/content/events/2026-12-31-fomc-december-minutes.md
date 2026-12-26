@@ -1,0 +1,14 @@
+---
+id: "fomc-december-minutes-2026-12"
+title: "美 12월 FOMC 의사록 공개"
+date: 2026-12-31
+market: "GLOBAL"
+scope: "all"
+category: "macro"
+impact: "mid"
+summary: "네이버 경제 leftover 12/25(101) 아시아경제 `277/0005861046`. leftover 키움 주간 leftover 의사록 30일(현지) 공개. leftover 12/8–9 결정은 `2026-12-09-us-fomc` leftover 만장일치 25bp·4.00~4.25%·내년 말 중간값 4.6%. leftover 14:00 ET면 한국 31일 04:00 — 목 휴장 전 인쇄. leftover 수 30일 한국 마지막 현금(15:30 KST=01:30 ET)에는 아직 없다. leftover 미 현물은 30일(현지) 오후 창. leftover 추가 긴축 형용사는 당일 전. leftover 1월 FOMC 일자는 계속 미인쇄라 칸을 열지 않는다. leftover 12/30 산업활동은 `2026-12-30-korea-industrial-activity-november`. leftover 같은 날 12월·연간 CPI는 `2026-12-31-korea-cpi-december` — 합치지 않는다. leftover KRX 휴장은 `2026-12-31-krx-year-end-holiday`. leftover 구글플레이는 `2026-12-31-google-play-external-payment`. leftover 1/4 10시 개장은 `2027-01-04-krx-new-year-open`."
+sourceUrl: "https://n.news.naver.com/mnews/article/277/0005861046"
+tags: ["FOMC", "Fed", "금리", "의사록", "매크로"]
+---
+
+네이버 경제 leftover 12/25 아시아경제가 30일(현지) 12월 의사록을 섹션에 잠갔다. 한국 31일 04:00 인쇄를 30일 종가로 읽지 않는다.
